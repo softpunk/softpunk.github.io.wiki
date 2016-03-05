@@ -1,0 +1,1 @@
+[How to be polite](https://medium.com/message/how-to-be-polite-for-geeks-86cb784983b1#.rbdx2qpcr)
