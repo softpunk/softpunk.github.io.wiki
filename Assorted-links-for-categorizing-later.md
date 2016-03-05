@@ -1,1 +1,3 @@
-[How to be polite](https://medium.com/message/how-to-be-polite-for-geeks-86cb784983b1#.rbdx2qpcr)
+> Politeness is very important, not just because it’s a better way to be in the world, but because it is more effective. People often say their message is too important to bother being polite, but that’s serving their ego, not the message or its cause. **If what you have to say is so important the other person must hear it, then you must say it in the way they will most likely hear it **— respectfully, clearly, and with empathy and attention to the hearer, to make a space for conversation and clarification. That moment in disaster movies where the president finally listens to the protagonist because he just rudely started screaming his head off? That doesn’t happen in real life. The people who do that get dragged away by the Secret Service.
+
+**[How to be Polite](https://medium.com/message/how-to-be-polite-for-geeks-86cb784983b1#.rbdx2qpcr)**
